@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "510149440",
+    "project_id": "brrexamendos-cb3c1",
+    "storage_bucket": "brrexamendos-cb3c1.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:510149440:android:f4bc0648794ec09f8130a5",
+        "android_client_info": {
+          "package_name": "com.example.brrexamendos"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAL5GxEU5PUGDqAe_0B0t-O_L3TUza55Wk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
